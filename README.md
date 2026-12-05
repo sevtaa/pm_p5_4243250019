@@ -261,7 +261,7 @@ Dengan adanya pemisahan model, halaman, dan widget, struktur kode aplikasi menja
 
 Dalam pengerjaan tugas ini, AI digunakan sebagai alat bantu untuk memahami konsep pengembangan aplikasi Flutter, membantu penyelesaian permasalahan kode, serta membantu penyusunan dokumentasi README.md.
 
-Implementasi kode program, penyesuaian tampilan, dan pengujian aplikasi dilakukan serta diperiksa kembali oleh mahasiswa.
+Implementasi kode program, penyesuaian tampilan, dan pengujian aplikasi dilakukanoleh mahasiswa.
 
 ---
 
